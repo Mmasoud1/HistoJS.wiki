@@ -24,7 +24,7 @@ This project and everyone participating in it is governed by the [Code of Conduc
 
 > **Note:** Please don't file an issue to ask a question. You'll get faster results by using the resources below.
 
-* [HistoJS Discussions Board](https://github.com/brainchop/brainchop/discussions)
+* [HistoJS Discussions Board](https://github.com/HistoJS/HistoJS/discussions)
 * [HistoJS FAQ](wiki/faq/)
 
 ## What should I know before I get started?
@@ -42,14 +42,10 @@ Folder structure
     * style 
     * lib
     * js 
-    * MRI (data) 
-    * ExperimentalMode 
-    * ModelToLoad (Models)
-       * model11_gw_ae 
-           * colorLUT.json (Seg ROI Color Data)
-           * labels.json (Seg ROI Labels)
-           * group1-shard1of1.bin (Model Weights Binary file)
-           * model.json (Model Json file)         
+    * css 
+    * features 
+    * boundaries
+      
  
 
 
@@ -83,9 +79,9 @@ Include details about your configuration and environment:
 
 Please follow these steps to have your contribution considered by the maintainers:
 
-1. Fork brainchop repository to have a copy on your github.
-2. Push your updates to the forked brainchop repository on your github.
-3. Into your forked brainchop repository create a pull request, it should show you the base repository (original one)  and the head repository (forked one), choose master branch for each and create pull request
+1. Fork HistoJS repository to have a copy on your github.
+2. Push your updates to the forked HistoJS repository on your github.
+3. Into your forked HistoJS repository create a pull request, it should show you the base repository (original one)  and the head repository (forked one), choose master branch for each and create pull request
 4. After you submit your pull request, verify that all [status checks](https://help.github.com/articles/about-status-checks/) are passing <details><summary>What if the status checks are failing?</summary>If a status check is failing, and you believe that the failure is unrelated to your change, please leave a comment on the pull request explaining why you believe the failure is unrelated. A maintainer will re-run the status check for you. If we conclude that the failure was a false positive, then we will open an issue to track that problem with our status check suite.</details>
 
 5. Don't delete your forked repository until your pull request approved and merged. 
