@@ -1,8 +1,8 @@
 # Contributing to Brainchop
 
-Thanks for taking the time to contribute to brainchop! 
+Welcome again to brainchop, and thank you for taking the time to contribute! 
 
-The following is our set of guidelines to ease your contributing. 
+The following is our set of guidelines to ease your contribution. 
 
 #### Table Of Contents
 
@@ -20,19 +20,91 @@ The following is our set of guidelines to ease your contributing.
 
 This project and everyone participating in it is governed by the [Code of Conduct](CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code. Please report unacceptable behavior to [atom@github.com](mailto:atom@github.com).
 
-## Having a question
+## Having a question? 
 
-> **Note:** [Please don't file an issue to ask a question.](https://blog.atom.io/2016/04/19/managing-the-deluge-of-atom-issues.html) You'll get faster results by using the resources below.
+> **Note:** Please don't file an issue to ask a question. You'll get faster results by using the resources below.
 
-We have an official message board with a detailed FAQ and where the community chimes in with helpful advice if you have questions.
-
-* [Github Discussions, the official brainchop message board](https://github.com/atom/atom/discussions)
-* [Brainchop FAQ](https://flight-manual.atom.io/faq/)
+* [Brainchop Discussions Board](https://github.com/brainchop/brainchop/discussions)
+* [Brainchop FAQ](wiki/faq/)
 
 ## What should I know before I get started?
 
 ### Project Structure
 
+Project-Structure
+==================
+
+2014/2015 Project structure base for all in-house projects (excluding those using legacy or past systems)
+
+vhost project folder structure 
+=============================== 
+
+ * vhosts (usually /usr/share/nginx/vhosts or /var/www/vhosts)
+  * {projectname}
+    * **public** 
+    * **private** (***used to be CI for codeigniter***)
+    * backup 
+    * certs 
+    * log 
+    * tmp 
+
+web-app folder structure  
+=========================
+N.b.: within vhost project folder structure
+
+ * **public** 
+  * {routerfile}.php 
+  * font 
+  * css 
+  * img 
+  * js 
+  * themes 
+     * {theme[x]} 
+         * font 
+         * css 
+         * img 
+         * js
+         * licenses
+  * media (symbolic links to uploads) 
+  * licenses 
+ * **private** 
+  * uploads 
+  * src (composer.json lives in here)
+     * vendor 
+         * autoload.php (composer autoloader)
+         * cd2
+             * base 
+                 * **data** 
+                 * models
+                 * libaries
+                 * helpers
+                 * **assets** 
+         * {vendor[x]} 
+             * {package} 
+                 * **data** 
+                 * models
+                 * libaries
+                 * helpers
+                 * **assets** 
+
+Assets folder structure
+========================
+ * **assets** 
+  * views 
+  * scss 
+  * less  
+  * font  
+  * css  
+  * img  
+  * js  
+  * cs 
+
+Data folder structure
+======================
+ * **data** 
+   * validations
+   * schemas 
+   * regex 
 
 
 ## How Can I Contribute?
