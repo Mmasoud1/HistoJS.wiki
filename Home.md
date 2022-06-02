@@ -75,7 +75,7 @@ Include details about your configuration and environment:
 
 * **Which version of OS, Browser, GPU, CPU are you using**?
 * **What size of RAM you are using**?
-* **Which model you used with the  problem **?
+* **Which model you used with the  problem**?
 
 
 
