@@ -1,6 +1,6 @@
-# Contributing to Brainchop
+# Contributing to HistoJS
 
-Welcome again to brainchop, and thank you for taking the time to contribute! 
+Welcome again to HistoJS, and thank you for taking the time to contribute! 
 
 The following is our set of guidelines to ease your contribution. 
 
@@ -18,14 +18,14 @@ The following is our set of guidelines to ease your contribution.
 
 ## Code of Conduct
 
-This project and everyone participating in it is governed by the [Code of Conduct](CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code. Please report unacceptable behavior to [brainchop@github.com](mailto:brainchop@github.com).
+This project and everyone participating in it is governed by the [Code of Conduct](CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code. Please report unacceptable behavior to [HistoJS@github.com](mailto:HistoJS@github.com).
 
 ## Having a question? 
 
 > **Note:** Please don't file an issue to ask a question. You'll get faster results by using the resources below.
 
-* [Brainchop Discussions Board](https://github.com/brainchop/brainchop/discussions)
-* [Brainchop FAQ](wiki/faq/)
+* [HistoJS Discussions Board](https://github.com/brainchop/brainchop/discussions)
+* [HistoJS FAQ](wiki/faq/)
 
 ## What should I know before I get started?
 
@@ -42,10 +42,6 @@ Folder structure
     * style 
     * lib
     * js 
-       * mainMeshNetFunctions.js ( Brainchop main functions)
-       * mainNiftiReadingFunctions.js (Nifti functions)
-       * mainParameters.js 
-    * python  
     * MRI (data) 
     * ExperimentalMode 
     * ModelToLoad (Models)
