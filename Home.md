@@ -38,20 +38,23 @@ Brainchop Project structure
 
 Folder structure  
 =========================
-
   * **Root**  
-  * style 
-  * lib
-  * js 
-  * python  
-  * MRI (data) 
-  * ExperimentalMode 
-  * ModelToLoad (Models)
-     * model11_gw_ae 
-         * colorLUT.json (Seg ROI Color Data)
-         * labels.json (Seg ROI Labels)
-         * group1-shard1of1.bin (Model Weights Binary file)
-         * model.json (Model Json file)     
+    * style 
+    * lib
+    * js 
+       * mainMeshNetFunctions.js ( Brainchop main functions)
+       * mainNiftiReadingFunctions.js (Nifti functions)
+       * mainParameters.js 
+    * python  
+    * MRI (data) 
+    * ExperimentalMode 
+    * ModelToLoad (Models)
+       * model11_gw_ae 
+           * colorLUT.json (Seg ROI Color Data)
+           * labels.json (Seg ROI Labels)
+           * group1-shard1of1.bin (Model Weights Binary file)
+           * model.json (Model Json file)         
+ 
 
 
 ## How Can I Contribute?
