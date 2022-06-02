@@ -27,17 +27,9 @@ This project and everyone participating in it is governed by the [Code of Conduc
 * [HistoJS Discussions Board](https://github.com/HistoJS/HistoJS/discussions)
 * [HistoJS FAQ](wiki/faq/)
 
-## What should I know before I get started?
 
 ### Project Structure
 
-Project-Structure
-==================
-
-Brainchop Project structure
-
-Folder structure  
-=========================
   * **Root**  
     * style 
     * lib
