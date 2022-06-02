@@ -73,8 +73,9 @@ Bugs are tracked as [GitHub issues](https://guides.github.com/features/issues/).
 
 Include details about your configuration and environment:
 
-* **Which version of Atom are you using?** You can get the exact version by running `atom -v` in your terminal, or by starting Atom and running the `Application: About` command from the [Command Palette](https://github.com/atom/command-palette).
-* **What's the name and version of the OS you're using**?
+* **Which version of OS, Browser, GPU, CPU are you using**?
+* **What size of RAM you are using**?
+* **Which model you used with the  problem **?
 
 
 
