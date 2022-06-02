@@ -34,77 +34,24 @@ This project and everyone participating in it is governed by the [Code of Conduc
 Project-Structure
 ==================
 
-2014/2015 Project structure base for all in-house projects (excluding those using legacy or past systems)
+Brainchop Project structure
 
-vhost project folder structure 
-=============================== 
-
- * vhosts (usually /usr/share/nginx/vhosts or /var/www/vhosts)
-  * {projectname}
-    * **public** 
-    * **private** (***used to be CI for codeigniter***)
-    * backup 
-    * certs 
-    * log 
-    * tmp 
-
-web-app folder structure  
+Folder structure  
 =========================
-N.b.: within vhost project folder structure
 
- * **public** 
-  * {routerfile}.php 
-  * font 
-  * css 
-  * img 
+  * **Root**  
+  * style 
+  * lib
   * js 
-  * themes 
-     * {theme[x]} 
-         * font 
-         * css 
-         * img 
-         * js
-         * licenses
-  * media (symbolic links to uploads) 
-  * licenses 
- * **private** 
-  * uploads 
-  * src (composer.json lives in here)
-     * vendor 
-         * autoload.php (composer autoloader)
-         * cd2
-             * base 
-                 * **data** 
-                 * models
-                 * libaries
-                 * helpers
-                 * **assets** 
-         * {vendor[x]} 
-             * {package} 
-                 * **data** 
-                 * models
-                 * libaries
-                 * helpers
-                 * **assets** 
-
-Assets folder structure
-========================
- * **assets** 
-  * views 
-  * scss 
-  * less  
-  * font  
-  * css  
-  * img  
-  * js  
-  * cs 
-
-Data folder structure
-======================
- * **data** 
-   * validations
-   * schemas 
-   * regex 
+  * python  
+  * MRI (data) 
+  * ExperimentalMode 
+  * ModelToLoad (Models)
+     * model11_gw_ae 
+         * colorLUT.json (Seg ROI Color Data)
+         * labels.json (Seg ROI Labels)
+         * group1-shard1of1.bin (Model Weights Binary file)
+         * model.json (Model Json file)     
 
 
 ## How Can I Contribute?
