@@ -46,3 +46,4 @@ Please note: if the name of the OME image file is $fileName$.ome.tif (e.g. TONSI
 
 The Channel metadata CSV file must have at least two columns: 'channel_number' and 'channel_name'
 
+H/W configuration: Processor - Intel® Core™ i7-8700 CPU @ 3.20GHz × 12, RAM - 16GB, GPU - GeForce GTX 1050
