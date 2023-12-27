@@ -1,5 +1,3 @@
-# Contributing to HistoJS
-
 Welcome again to HistoJS, and thank you for taking the time to contribute! 
 
 The following is our set of guidelines to ease your contribution. 
