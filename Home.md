@@ -1,6 +1,6 @@
 ## Welcome to HistoJS 
 
-**HistoJS** is a Web-based tool for Multiplexed images.  
+**HistoJS** is a Web-based tool for Multiplexed images.  The software can be deployed on clusters, as well as on the cloud or a local client-side machine. 
 
 
 
