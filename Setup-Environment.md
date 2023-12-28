@@ -18,14 +18,14 @@ After creating the histojs environment, from the root level of the repository op
     python RestApi.py
 ```
 
-To run the localhost in the browser, just start up a simple local server from the root level of the repository with any available port number 8xxx (e.g. 8020)
+To run the local host in the browser, just start up a simple local server from the root level of the repository with any available port number 8xxx (e.g. 8020)
 
 ```bash
     python -m http.server 8xxx
 ```
 
 
--In the browser url type: 
+-In the browser url open the local host: 
 
 ```bash
     http://localhost:8020/
@@ -33,12 +33,12 @@ To run the localhost in the browser, just start up a simple local server from th
       
   
 
-A dockerized version will be released soon for the api. 
+
 
 For using the backbone DSA server, you need to create a user account on any DSA servers and upload your OME image, cells mask, and channels metadata CSV file to your collection as in this link:
 
 ```bash
-    https://styx.neurology.emory.edu/girder/#folder/5e361c5c34679044bda81b11
+    https://styx.neurology.emory.edu/girder/#folder/658d5f2ca45554f5d9171e01
 ``` 
 
 
