@@ -1,6 +1,6 @@
 ## Welcome to HistoJS 
 
-**HistoJS** is an a Web-based tool for Multiplexed images.  
+**HistoJS** is a Web-based tool for Multiplexed images.  
 
 <div align="center">
 
