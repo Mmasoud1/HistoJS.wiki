@@ -17,6 +17,6 @@ Also, end-user can install DSA locally on the user machine or the user cluster t
 
 
 ### <a name='Q3'></a> Is there any public  Multiplexed images datasets provided to test HistoJS?
-We provide public Multiplexed images on [Styx](https://styx.neurology.emory.edu/girder) with the collection [A_OME_TIFF](https://styx.neurology.emory.edu/girder/#collection/658d3b0ea45554f5d9171dbe)  that end user can access from HistoJS and try. 
+We provide public Multiplexed images on [Styx](https://styx.neurology.emory.edu/girder) with the collection [A_OME_TIFF](https://styx.neurology.emory.edu/girder/#collection/658d3b0ea45554f5d9171dbe)  that end user can access from HistoJS and try. (Data Sources: [nanoString](https://nanostring.com/products/geomx-digital-spatial-profiler/spatial-organ-atlas/mouse-brain/) and [Rashid et al](10.7303/syn17865732) ) 
 
 ![image](https://github.com/Mmasoud1/HistoJS/assets/36082112/8bd8ca57-02de-4fa1-872b-6ace6eef7c13)
