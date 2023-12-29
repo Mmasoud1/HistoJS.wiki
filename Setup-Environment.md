@@ -5,7 +5,7 @@
 ```
 
 
-For deploy HistoJS on cluster or a local client-side machine, first download or clone HistoJS repository:  
+For deploying HistoJS on a cluster or a local client-side machine, first download or clone HistoJS repository:  
 ```bash
     git clone https://github.com/Mmasoud1/HistoJS.git
 ```
