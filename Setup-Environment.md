@@ -1,3 +1,15 @@
+Basically, HistoJS has a front-end, Flask as the back-end framework, and a images database (i.e. Digital Slide Archive) —it can be conceptualized as having three layers:
+
+* **JavaScript UI Layer (Front-End):** This is the layer that the end-users interact with, and can handle the browsing and OME-TIFF channels grouping phase. 
+
+* **Flask (Back-End) Layer:** This Python layer, powered by Flask handles the analysis phase.
+
+* **Data Layer (Digital Slide Archive):** This is where OME-TIFF data is stored, retrieved, and managed. It includes a data management system and Rest APIs to handle the requests.
+
+
+***
+
+### **Flask (Back-End) Layer:**
 
 - Install requirements
 ```bash
@@ -27,21 +39,23 @@ After creating the histojs environment, from the root level of the repository op
     python RestApi.py
 ```
 
-To run the local host in the browser, just start up a simple local server from the root level of the repository with any available port number 8xxx (e.g. 8020)
+### **JavaScript UI Layer (Front-End):**
+
+To run the local host in the browser, just start up a simple local server from the root level of the repository with any available port number 8xxx (e.g., 8020)
 
 ```bash
     python -m http.server 8xxx
 ```
 
 
--In the browser url open the local host: 
+-In the browser URL open the local host with the selected port number (e.g., 8020): 
 
 ```bash
     http://localhost:8020/
 ```       
       
   
-## DSA Server
+### **Data Layer (Digital Slide Archive):**
 
 For using the backbone Digital Slide Archive (DSA) server (e.g., [Styx](https://styx.neurology.emory.edu/girder/#collections) ), you need to create a user account on any DSA servers and upload your OME-TIFF image, cells mask (Optional), and the channels metadata CSV file to your collection as in this link:
 
