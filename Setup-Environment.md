@@ -39,6 +39,9 @@ After creating the histojs environment, from the root level of the repository op
     source activate histojs
     python RestApi.py
 ```
+<br />
+<br />
+<br />
 
 ### **JavaScript UI Layer (Front-End):**
 
@@ -52,14 +55,16 @@ After creating the histojs environment, from the root level of the repository op
 - In the browser URL, open the local host with the selected port number (e.g., 8020): 
 
 ```bash
-    http://localhost:8020/
+    localhost:8020/
 ```       
 The following demo summarizes the above steps. However, the conda environment creation was bypassed in that demo because it was already created before.
 
 
 https://github.com/Mmasoud1/HistoJS/assets/36082112/0a3c4a5b-16d5-437d-9218-56ecfdae7f12
 
-
+<br />
+<br />
+<br />
       
   
 ### **Data Layer (Digital Slide Archive):**
@@ -69,10 +74,13 @@ For using the backbone Digital Slide Archive (DSA) server (e.g., [Styx](https://
 ```bash
     https://styx.neurology.emory.edu/girder/#folder/658d5f2ca45554f5d9171e01
 ``` 
+<br />
+<br />
 
 
 **Please note:** if the name of the OME image file is $fileName$.ome.tif (e.g. TONSIL-1_40X.ome.tif), the **optional** cell mask image name  must be $fileName$_cellMask.tiff (e.g., TONSIL-1_40X_cellMask.tiff), and the Channel metadata CSV file name should be $fileName$_channel_metadata.csv (e.g., TONSIL-1_40X_channel_metadata.csv) 
 
+<br />
 
 
 <div align="center">
@@ -82,6 +90,9 @@ For using the backbone Digital Slide Archive (DSA) server (e.g., [Styx](https://
 **DSA example of OME-TIFF data host (Data source: [Rashid et al](https://doi.org/10.7303/syn17865732))**
 </div>
 
+<br />
+<br />
+<br />
 
 The Channel metadata CSV file must have at least two columns: **'channel_number'** and **'channel_name'** : 
 
