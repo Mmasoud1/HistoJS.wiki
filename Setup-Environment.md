@@ -79,14 +79,14 @@ For using the backbone Digital Slide Archive (DSA) server (e.g., [Styx](https://
 
 ![image](https://github.com/Mmasoud1/HistoJS/assets/36082112/47107f42-6f25-4136-8a07-2d492a12d5b8)
 
-**DSA example of OME-TIFF data host (Data source: [Rashid et al](https://doi.org/10.7303/syn17865732)*
+**DSA example of OME-TIFF data host (Data source: [Rashid et al](https://doi.org/10.7303/syn17865732))**
 </div>
 
 
 The Channel metadata CSV file must have at least two columns: **'channel_number'** and **'channel_name'** : 
 
-<div align="center">
+
 ![Screenshot 2023-12-29 at 13-10-48 LUNG-3-PR_40X_channel_metadata](https://github.com/Mmasoud1/HistoJS/assets/36082112/2c8bc4ba-f162-4e3c-b32f-31b6e69b106d)
-</div>
+
 
 
