@@ -4,6 +4,15 @@
     3.4 < python < 3.8  is recommended
 ```
 
+
+For deploy HistoJS on cluster or a local client-side machine, first download or clone HistoJS repository:  
+```bash
+    git clone https://github.com/Mmasoud1/HistoJS.git
+```
+
+
+Then create histojs conda env 
+
 ```bash
     conda env create -f histojs.yml
 ```
@@ -32,7 +41,6 @@ To run the local host in the browser, just start up a simple local server from t
 ```       
       
   
-
 
 
 For using the backbone DSA server, you need to create a user account on any DSA servers and upload your OME image, cells mask, and channels metadata CSV file to your collection as in this link:
