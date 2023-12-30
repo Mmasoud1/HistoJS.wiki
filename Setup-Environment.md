@@ -87,7 +87,7 @@ For using the backbone Digital Slide Archive (DSA) server (e.g., [Styx](https://
 
 ![image](https://github.com/Mmasoud1/HistoJS/assets/36082112/47107f42-6f25-4136-8a07-2d492a12d5b8)
 
-**DSA example of OME-TIFF data host (Data source: [Rashid et al](https://doi.org/10.7303/syn17865732))**
+**DSA example of OME-TIFF data hosting (Data source: [Rashid et al](https://doi.org/10.7303/syn17865732))**
 </div>
 
 <br />
