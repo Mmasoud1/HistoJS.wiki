@@ -27,3 +27,24 @@
 **OSError:** [Errno 98] Address already in use
 
 **Solution:** netstat -tulpn    // to find which PID to kill if possible, then  $ kill -9 pid
+
+<br/>
+<br/>
+
+
+**Flask 1.1.2**
+
+**ImportError:** cannot import name 'escape' from 'jinja2' (/usr/local/lib/python3.8/site-packages/jinja2/__init__.py)
+
+**[Solution:](https://github.com/pallets/flask/issues/4494)** pip uninstall Jinja2, itsdangerous, werkzeug   and then  pip install  Jinja2==3.0.3, itsdangerous==2.0.1, werkzeug==2.0.2
+
+
+<br/>
+<br/>
+
+**Save feature data locally**
+
+**Connection Error:** Cross-Origin Request Blocked, 414 URI Too Long
+
+**Solution:** install proper Flask version (e.g., 1.1.2)
+
