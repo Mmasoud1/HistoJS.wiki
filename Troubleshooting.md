@@ -74,4 +74,4 @@ pip install werkzeug==2.0.2
 
 **Remove Conda Env:** conda remove -n histojs --all
 
-
+**Create Conda Env:** conda env create -f histojs.yml
