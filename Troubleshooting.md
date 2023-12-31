@@ -23,5 +23,7 @@
 ***
 
 **Flask**
+
 **OSError:** [Errno 98] Address already in use
+
 **Solution:** netstat -tulpn    // to find which PID to kill if possible, then  (kill <pid>)
