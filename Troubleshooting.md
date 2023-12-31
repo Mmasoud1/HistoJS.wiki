@@ -36,8 +36,19 @@
 
 **ImportError:** cannot import name 'escape' from 'jinja2' (/usr/local/lib/python3.8/site-packages/jinja2/__init__.py)
 
-**[Solution:](https://github.com/pallets/flask/issues/4494)** pip uninstall Jinja2, itsdangerous, werkzeug   and then  pip install  Jinja2==3.0.3, itsdangerous==2.0.1, werkzeug==2.0.2
+**[Solution:](https://github.com/pallets/flask/issues/4494)** 
 
+pip uninstall Jinja2
+
+pip install Jinja2==3.0.3
+
+pip uninstall itsdangerous
+
+pip install itsdangerous==2.0.1
+
+pip uninstall werkzeug   
+
+pip install werkzeug==2.0.2
 
 
 
@@ -52,7 +63,15 @@
 
 
 ***
+***
+
+### **Miscellaneous:**
+
 
 **Get Python Packages:**  pip freeze > requirements.txt
 
 **Get outdated packages:** pip list --outdated
+
+**Remove Conda Env:** conda remove -n histojs --all
+
+
