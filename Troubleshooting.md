@@ -38,6 +38,8 @@
 
 **[Solution:](https://github.com/pallets/flask/issues/4494)** pip uninstall Jinja2, itsdangerous, werkzeug   and then  pip install  Jinja2==3.0.3, itsdangerous==2.0.1, werkzeug==2.0.2
 
+Installing flask-1.1.4 will also installing Jinja2-2.11.3 Werkzeug-1.0.1 click-7.1.2 flask-1.1.4 itsdangerous-1.1.0
+
 
 <br/>
 <br/>
@@ -48,3 +50,9 @@
 
 **Solution:** install proper Flask version (e.g., 1.1.2)
 
+
+***
+
+**Get Python Packages:**  pip freeze > requirements.txt
+
+**Get outdated packages:** pip list --outdated
