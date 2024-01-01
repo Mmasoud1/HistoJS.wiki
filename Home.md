@@ -27,7 +27,7 @@
 | Multiple blending and channel composite options are available with HistoJS to show marker distributions.  | ![image15](https://github.com/Mmasoud1/HistoJS/assets/36082112/2d5b6289-651e-4ab6-94a4-d974826e9423)      | 
 | The HistoJS analysis phase of the cell populations can be performed using the tool analysis UI. The image shows how to perform cell gating, phenotyping, cell interactions,  and many other options.  | ![image14](https://github.com/Mmasoud1/HistoJS/assets/36082112/e4933d77-c34e-4be7-94db-a7d0466015e4)      | 
 
-**Data Sources:** [nanoString](https://nanostring.com/products/geomx-digital-spatial-profiler/spatial-organ-atlas/mouse-brain/) and [Rashid et al.](https://doi.org/10.7303/syn17865732)
+**OME-TIFF Dataset Sources:** [nanoString](https://nanostring.com/products/geomx-digital-spatial-profiler/spatial-organ-atlas/mouse-brain/) and [Rashid et al.](https://doi.org/10.7303/syn17865732)
 
 <br/>
 <br/>
