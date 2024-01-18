@@ -78,4 +78,4 @@ This packages included with the yml file
 
 To create a standalone environment named histojs with Python 3.x and all required package versions, run: 
 
-**$ conda create -n histojs python=3.7 --file requirements.txt
+conda create -n histojs python=3.7 --file requirements.txt
