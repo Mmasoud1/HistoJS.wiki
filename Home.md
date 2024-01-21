@@ -1,8 +1,12 @@
 ## Welcome to HistoJS 
 
+
+**HistoJS** is a groundbreaking tool designed to transform spatial biology research. Are you facing challenges with highly-multiplexed immunofluorescence images? HistoJS is here to revolutionize your experience. With its open-source and extensible capabilities, HistoJS offers unparalleled insights into single-cell spatial relationships. Its interactive interface, powered by advanced machine learning algorithms, is tailored for the biomedical community, making complex analyses more accessible than ever. Manage, store, and analyze multi-channel OME-Tiff files with ease, thanks to Digital Slide Archive integration. Analyze your images remotely or locally, all within a user-friendly environment. Thanks for joining the HistoJS community today. Explore its vast potential and advance your research to new heights. Visit our [Setup Environment](https://github.com/Mmasoud1/HistoJS/wiki/Setup-Environment) page to get started!
+
+
 **HistoJS** is a Web-based tool for Multiplexed images.  The software can be deployed on clusters, as well as on the cloud or a local client-side machine. 
 
-
+<br>
 
 <div align="center">
 
