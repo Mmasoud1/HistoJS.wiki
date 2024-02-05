@@ -9,7 +9,7 @@ The Digital Slide Archive (DSA) is an open source free license platform that pro
 
 ### <a name='Q2'></a> How to maintain data privacy?
 
-End-user data (e.g. OME.Tiff files) privacy can be  maintained by the authentication process when data hosted privately on the The Digital Slide Archive (DSA) platforms( e.g. [Styx](https://styx.neurology.emory.edu/girder)).  DSA is a **Secure Data Management** platform provides fine-grained user or role-based access to datasets, images & metadata, and annotation. 
+End-user data (e.g. OME.Tiff files) privacy can be  maintained by the authentication process when data hosted privately on the Digital Slide Archive (DSA) platforms( e.g. [Styx](https://styx.neurology.emory.edu/girder)).  DSA is a **Secure Data Management** platform provides fine-grained user or role-based access to datasets, images & metadata, and annotation. 
 
 Also, end-user can install DSA locally on the user machine or the user cluster to host his Multiplexed images, and add the local DSA path to HistoJS DSA hosts form accessible from Settings. 
 
