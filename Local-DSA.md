@@ -10,19 +10,51 @@ After successfully installing and running the local instance of DSA, you can con
 <br>
 <br>
 
-If local server can't be added and show this message "No response from server"  
+<br>
+<br>
+
+If local server can't be added and HistoJS shows this message "**No response from server**"  
+
+<br>
+<br>
 
 <img width="1287" height="673" alt="image" src="https://github.com/user-attachments/assets/9a80647c-48fb-4d29-8698-ae319567d3a1" />
 
+
+<br>
 <br>
 
-then the problem comes from CORS such that to be more verified :
+This issue is often caused by a Cross-Origin Resource Sharing (CORS) configuration problem. To verify whether CORS is the cause, open the browser developer console **(F12 → Console)** and look for CORS-related errors similar to the following:
+
+<br>
+<br>
 
 <img width="1497" height="183" alt="image" src="https://github.com/user-attachments/assets/74400c9b-3e6b-46c0-bef3-6f2556e68bb6" />
 
-<br> 
-In this case make sure this advanced settings properly configured such that CORS Allowed Origins is set to * 
 
+<br>
+<br>
+
+In this case make sure to login to DSA as administrator using :
+
+user: **admin** 
+
+and 
+
+password: **password** 
+
+<br>
+<br>
+
+<img width="602" height="317" alt="image" src="https://github.com/user-attachments/assets/2c6a9561-16da-4882-86ca-4a6bb73c1339" />
+
+<br>
+<br>
+
+Then go to  **admin console** - **Server Configuration** - **Advanced Settings**  and properly configure  **CORS Allowed Origins** and set it to * 
+
+<br>
+<br>
 <img width="1834" height="883" alt="image" src="https://github.com/user-attachments/assets/774d2d3e-94fc-41d5-acb0-6f7889378840" />
 
 
