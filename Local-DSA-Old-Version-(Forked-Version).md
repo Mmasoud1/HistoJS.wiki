@@ -33,10 +33,10 @@ docker ps
 
 ---
 
-# Clone the Repository
+# Clone the forked old DSA Repository
 
 ```bash
-git clone <YOUR_FORK_URL>
+git clone  https://github.com/Mmasoud1/digital_slide_archive.git
 cd digital_slide_archive/ansible
 ```
 
