@@ -173,9 +173,12 @@ Name: Local DSA
 Path: http://localhost:8080/api/v1
 ```
 
+<img width="648" height="405" alt="image" src="https://github.com/user-attachments/assets/a881ac50-acd3-43c7-a05a-9bf76f44da5a" />
+
+
 ---
 
-# Verify DSA API
+# (Optional) Verify DSA API
 
 Test:
 
